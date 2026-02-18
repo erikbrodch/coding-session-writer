@@ -1,0 +1,6 @@
+{
+  "name": "coding-session-writer",
+  "description": "Turn your Claude Code sessions into LinkedIn posts and blog drafts",
+  "version": "1.0.0",
+  "author": "erikbrodch"
+}
